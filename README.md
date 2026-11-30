@@ -84,6 +84,7 @@ Generators for game-ready 2D assets, character sprites, sprite sheets, and pixel
 - [Sprite-AI](https://www.sprite-ai.art) — Sprite generator, editor, and animator with MCP integration for Claude Code and Cursor.
 - [AutoSprite](https://www.autosprite.io) — Upload a single sprite, pick a moveset, and export engine-ready sprite sheets for Unity, Godot, and GameMaker.
 - [Sorceress](https://sorceress.games) — All-in-one suite: generate a character, animate with AI video, then auto-slice into a game-ready sprite sheet.
+- [Voidless](https://voidless.dev) — Game asset platform for pixel-art and 2D sprites, 8/16/32-direction turning sprite stacks, animated 3D voxel models, tilesets, SFX, and music; includes free browser tools ([Voidless Monarch](https://voidless.dev/monarch)) and an MCP server.
 - [Scenario](https://www.scenario.com) — Custom-trained, style-consistent generation used by Ubisoft and InnoGames; Unity/Unreal plugins.
 - [Leonardo AI](https://leonardo.ai) — General image generator with game-asset fine-tuned models and custom LoRA training.
 - [Recraft](https://www.recraft.ai) — Strong for vector graphics (SVG) and consistent icon/UI sets.
@@ -211,6 +212,7 @@ Plugins and bridges connecting AI models directly to Unity, Unreal, Godot, and B
 - [Godot MCP](https://github.com/Coding-Solo/godot-mcp) — MCP server that lets AI agents launch Godot, run projects, and capture debug output for autonomous correction.
 - [BlenderMCP](https://github.com/ahujasid/blender-mcp) — Connects Blender to Claude AI via MCP; enables prompt-assisted 3D modeling and scene creation.
 - [Unity AI](https://unity.com/features/ai) — Official Unity in-editor assistant, AI Gateway, and MCP Server for asset generation and agentic coding (Unity 6+).
+- [Voidless MCP](https://github.com/voidless-03/voidless-mcp) — Hosted (`https://mcp.voidless.dev/mcp`) and local (`npx voidless-mcp`) MCP server for generating game sprites, animations, tilesets, 3D models, SFX, and music directly from Claude Code, Cursor, or ChatGPT; free tools included.
 - [ChatGPT-API-unity](https://github.com/hexthedev/ChatGPT-API-unity) — ChatGPT API binding for Unity C# (pure C#).
 - [Hugging Face API Unity Integration](https://github.com/huggingface/unity-api) — Connects Unity projects to Hugging Face Inference API models.
 - [UnityNeuroSpeech](https://github.com/unityneurospeech) — Unity framework for real-time voice AI: Whisper (STT) + Ollama (LLM) + XTTS (TTS), fully local.
