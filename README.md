@@ -46,6 +46,7 @@ Full platforms that let you create playable games from text prompts or with AI-a
 - [Star AI Game Generator](https://buildwithstar.com) — Free, generates a playable browser game from a prompt in ~30 seconds; no coding required.
 - [Jabali.ai](https://www.jabali.ai) — Multiplayer-first AI game jams; includes modes like trivia, racing, and side-scrollers.
 - [Promethean AI](https://www.prometheanai.com) — Populates full 3D environments from natural-language instructions; integrates with Unity and Unreal; used by PlayStation Studios.
+- [Seele AI](https://www.seeles.ai/) — Build games from text prompts, refine gameplay through follow-up instructions, and publish playable versions on the web.
 ---
  
 ## Code Assistants & Copilots
