@@ -58,6 +58,7 @@ AI pair programmers and editors for C#, C++, GDScript, and other game-dev langua
 - [Claude Code](https://claude.ai) — Agentic CLI/IDE coding tool by Anthropic; commonly used for Unity, Godot, and Unreal scripting.
 - [Aider](https://aider.chat) — Open-source AI pair programmer that edits code in your local git repo via terminal.
 - [Continue.dev](https://continue.dev) — Open-source AI code assistant that plugs into VS Code and JetBrains; works with any model.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 ---
  
 ## 3D Asset Generation
