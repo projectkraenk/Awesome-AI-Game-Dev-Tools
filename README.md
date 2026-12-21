@@ -89,6 +89,7 @@ Generators for game-ready 2D assets, character sprites, sprite sheets, and pixel
 - [Recraft](https://www.recraft.ai) — Strong for vector graphics (SVG) and consistent icon/UI sets.
 - [Midjourney](https://www.midjourney.com) — High-end concept art and mood-board generation.
 - [Stable Diffusion (ComfyUI)](https://github.com/comfyanonymous/ComfyUI) — Open-source local image generation with full control via node-based workflow.
+- [SpriteRelay](https://www.spriterelay.com) — Local MCP server for editing real `.aseprite` layers, frames, animation tags, and palettes live with native undo or in staged batch exports (paid from $7.99 once; licensed Aseprite required).
 ---
  
 ## Texture & Material Generation
