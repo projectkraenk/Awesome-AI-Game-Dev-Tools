@@ -161,6 +161,7 @@ Tools for generating and managing game sound effects and adaptive audio.
  
 - [ElevenLabs Sound Effects](https://elevenlabs.io/sound-effects) — Text-to-SFX generation bundled with ElevenLabs subscriptions; royalty-free.
 - [OptimizerAI](https://optimizerai.xyz) — Unlimited AI sound effect generation for games, videos, and apps.
+- [Sauravel](https://sauravel.com) — Game-audio workbench for indie/vibe-coded games: your coding agent scans for missing sounds, you shape picks from a 100,000+ CC0/CC-BY commercial SFX catalog or AI-generated SFX/music in a sound-shaping console, and confirmed files are auto-installed into your repo via remote MCP with CREDITS.md; free tier.
 - [SFXR / Bfxr](https://www.bfxr.net) — Classic free, open-source retro/chiptune sound-effect generator.
 - [jsfxr](https://sfxr.me) — Browser-based JavaScript port of SFXR; no install required.
 - [FMOD](https://www.fmod.com) — Industry-standard adaptive audio middleware; free under revenue threshold.
