@@ -190,6 +190,7 @@ Tools for procedurally generating game levels, dungeons, and maps.
 AI tools for game ideation, concept development, and competitive research.
  
 - [Ludo.ai](https://ludo.ai) — Market-trend analysis, concept fusion from top charts, sprite/icon generation, and playable prototype generator.
+- [DSH Explore](https://dshapp.ai/templates) — Game prototyping prompts and playable examples for exploring controls, camera movement and level ideas.
 ---
  
 ## World Models & Generative Engines
