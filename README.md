@@ -70,6 +70,7 @@ Tools that turn text prompts or images into export-ready 3D models.
 - [Alpha3D](https://www.alpha3d.io) — Full AI 3D pipeline: generate, refine topology/UVs/textures, rig, and export GLB, FBX, OBJ, STL.
 - [Luma AI (Genie)](https://lumalabs.ai) — NeRF-based capture plus text-to-3D generation; strong for photorealistic environments.
 - [Sloyd AI](https://www.sloyd.ai) — Parametric, slider-controlled 3D asset generation (adjust proportions precisely) rather than pure prompting.
+- [Quady3D](https://quady3d.com/) — Generate props from text or images, export GLB for Blender, and compare levels of detail for static meshes.
 - [3D AI Studio](https://www.3daistudio.com) — Aggregator giving access to multiple generation models under one dashboard.
 - [Spline AI](https://spline.design) — Web-based, browser-collaborative 3D design with AI generation and real-time multiplayer editing.
 - [Hunyuan3D (Tencent)](https://github.com/Tencent/Hunyuan3D-2) — Open-weight 3D generation model; widely used open-source option for organic shapes and characters.
