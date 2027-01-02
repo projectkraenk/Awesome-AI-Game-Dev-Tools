@@ -214,6 +214,7 @@ Plugins and bridges connecting AI models directly to Unity, Unreal, Godot, and B
 - [ChatGPT-API-unity](https://github.com/hexthedev/ChatGPT-API-unity) — ChatGPT API binding for Unity C# (pure C#).
 - [Hugging Face API Unity Integration](https://github.com/huggingface/unity-api) — Connects Unity projects to Hugging Face Inference API models.
 - [UnityNeuroSpeech](https://github.com/unityneurospeech) — Unity framework for real-time voice AI: Whisper (STT) + Ollama (LLM) + XTTS (TTS), fully local.
+- [Space3d for Claude Code](https://github.com/SpaceCorps/Space3d/tree/main/src/integrations/claude-code) — Guides Claude Code through building Rust games, simulating player input and comparing screenshots with the Space3d CLI.
 ---
  
 ## Testing & QA
