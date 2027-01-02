@@ -34,6 +34,7 @@ Pricing and features change frequently — treat every entry as a starting point
  
 Full platforms that let you create playable games from text prompts or with AI-assisted workflows, often requiring little or no code.
  
+- [AZIA by Lille](https://github.com/Townsvilledh/azia-by-lille) — Free open-source (AGPL-3.0) gaming segment of the Lille autonomous agent: direct the game you want and Lille carries it through study, design, 3D, rig, animation and engine stages with licence, proof-run and screenshot-grade gates; site at https://azia-by-lille.pages.dev. `open-source`
 - [Rosebud AI](https://rosebud.ai) — Prompt-to-game platform; describe an idea and get playable Three.js code, assets, and animations in the browser.
 - [Summer Engine](https://www.summerengine.com) — AI-native engine built on Godot 4; free, no watermark/revenue share, exports to Steam/desktop. Includes a CLI and MCP server for 44+ engine actions.
 - [Ztronica](https://ztronica.com) — AI-powered game creation and interactive experience builder for developers and creators.
